@@ -1,0 +1,20 @@
+{
+  "agent_name": "Quantum Encryption Talking Points Agent",
+  "agent_id": "699327d425423df058acddb0",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "sections": {
+      "type": "array",
+      "items": {
+        "title": "string",
+        "focus_area": "string",
+        "talking_points": "array of strings",
+        "key_stat": "string"
+      }
+    },
+    "executive_summary": "string",
+    "generated_for": "string"
+  }
+}

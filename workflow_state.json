@@ -1,0 +1,13 @@
+{
+  "agents": [
+    {
+      "agent_id": "699327d425423df058acddb0",
+      "agent_name": "Quantum Encryption Talking Points Agent",
+      "model": "sonar-pro",
+      "provider": "perplexity",
+      "node_id": "talking_points_agent"
+    }
+  ],
+  "knowledge_bases": [],
+  "schedules": []
+}

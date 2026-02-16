@@ -1,0 +1,36 @@
+{
+  "agent_name": "Quantum Encryption Talking Points Agent",
+  "agent_id": "699327d425423df058acddb0",
+  "description": "Researches current quantum encryption landscape and generates structured, executive-friendly talking points covering comparison with traditional encryption, implementation challenges/costs, and regulatory considerations. Tailors output to non-technical business stakeholders.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "sections": [
+      {
+        "title": "string",
+        "focus_area": "string",
+        "talking_points": [
+          "string"
+        ],
+        "key_stat": "string"
+      }
+    ],
+    "executive_summary": "string",
+    "generated_for": "string"
+  },
+  "example_response": {
+    "sections": [
+      {
+        "title": "sample string",
+        "focus_area": "sample string",
+        "talking_points": [
+          "sample string"
+        ],
+        "key_stat": "sample string"
+      }
+    ],
+    "executive_summary": "sample string",
+    "generated_for": "sample string"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "workflow": {
+    "nodes": [
+      {
+        "id": "input_node",
+        "type": "Input",
+        "label": "User Query",
+        "nodeCategory": "input"
+      },
+      {
+        "id": "talking_points_agent",
+        "type": "Agent",
+        "label": "Quantum Encryption Talking Points Agent",
+        "nodeCategory": "agent"
+      },
+      {
+        "id": "output_node",
+        "type": "Output",
+        "label": "Talking Points Output",
+        "nodeCategory": "end"
+      }
+    ],
+    "edges": [
+      {
+        "source": "input_node",
+        "target": "talking_points_agent"
+      },
+      {
+        "source": "talking_points_agent",
+        "target": "output_node"
+      }
+    ]
+  },
+  "agents": [
+    {
+      "node_id": "talking_points_agent",
+      "agent_id": "699327d425423df058acddb0",
+      "name": "Quantum Encryption Talking Points Agent",
+      "description": "Researches current quantum encryption landscape and generates structured, executive-friendly talking points covering comparison with traditional encryption, implementation challenges/costs, and regulatory considerations. Tailors output to non-technical business stakeholders.",
+      "agent_role": "Expert quantum encryption research analyst and executive communications specialist",
+      "agent_goal": "Research the current quantum encryption landscape using real-time web data and generate structured, executive-ready talking points tailored for non-technical business stakeholders. Cover three key areas based on user selection: comparison with traditional encryption, implementation challenges and costs, and regulatory/compliance considerations.",
+      "provider_id": "perplexity",
+      "model": "sonar-pro",
+      "temperature": 0.4,
+      "top_p": 0.95,
+      "image_output_config": null,
+      "voice_config": null,
+      "file_output": false,
+      "tool_configs": [],
+      "managed_agents": []
+    }
+  ]
+}
